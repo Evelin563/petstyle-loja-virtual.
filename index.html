@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Pet&Style | Produtos para pets estilosos</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Paleta de cores -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            honeydew: "#F0F7EA",
+            cornsilk: "#FFFAE0",
+            vanilla: "#EEE59F",
+            willow: "#AAD480",
+            emerald: "#75C97F",
+            deepGreen: "#3F7A4A"
+          }
+        }
+      }
+    };
+  </script>
+</head>
+
+<body class="bg-honeydew text-gray-800 font-sans">
+
+  <!-- CABEÇALHO -->
+  <header class="bg-cornsilk shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+
+      <div class="flex items-center gap-3">
+        <img 
+          id="log01"
+          src="log01.jpg"
+          alt="Logo Pet&Style"
+          class="w-12 h-12 object-contain"
+        />
+
+        <div>
+          <h1 class="text-2xl font-extrabold text-deepGreen leading-none">
+            Pet&Style
+          </h1>
+
+          <p class="text-xs text-deepGreen/80">
+            Estilo que eles merecem
+          </p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold">
+        <a href="#inicio" class="text-gray-700 hover:text-emerald transition">
+          Início
+        </a>
+
+        <a href="#produtos" class="text-gray-700 hover:text-emerald transition">
+          Produtos
+        </a>
+
+        <a href="#depoimentos" class="text-gray-700 hover:text-emerald transition">
+          Depoimentos
+        </a>
+
+        <a href="#contato" class="text-gray-700 hover:text-emerald transition">
+          Contato
+        </a>
+      </nav>
+
+      <button class="md:hidden text-3xl text-deepGreen">
+        ☰
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="inicio" class="bg-cornsilk">
+      <div class="max-w-7xl mx-auto px-5 py-16 lg:py-24 flex flex-col-reverse md:flex-row items-center gap-12">
+
+        <div class="w-full md:w-1/2 text-center md:text-left">
+
+          <span class="inline-block bg-honeydew text-deepGreen px-5 py-2 rounded-full text-sm font-semibold mb-5 shadow-sm">
+            ✦ Estilo, conforto e amor para o seu pet
+          </span>
+
+          <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-deepGreen leading-tight mb-6">
+            Produtos com estilo para pets que merecem o melhor!
+          </h2>
+
+          <p class="text-lg text-gray-700 mb-8 max-w-xl mx-auto md:mx-0">
+            Na Pet&Style, cada detalhe é pensado para unir beleza, conforto e bem-estar. 
+            Porque seu melhor amigo também merece desfilar com personalidade.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+            <a 
+              href="#produtos"
+              class="bg-emerald text-white px-8 py-3 rounded-full font-bold hover:bg-deepGreen transition shadow-md"
+            >
+              Ver produtos
+            </a>
+
+            <a 
+              href="#contato"
+              class="border-2 border-emerald text-deepGreen px-8 py-3 rounded-full font-bold hover:bg-honeydew transition"
+            >
+              Fale conosco
+            </a>
+          </div>
+
+        </div>
+
+        <div class="w-full md:w-1/2">
+          <img 
+            src="hero-pet.jpg"
+            alt="Cachorro e gato juntos"
+            class="w-full h-[320px] sm:h-[420px] object-cover rounded-[2rem] shadow-xl"
+          />
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section class="py-10 px-5 bg-honeydew">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-6">
+
+        <div class="bg-cornsilk rounded-3xl p-6 flex items-center gap-4 shadow-sm">
+          <div class="w-12 h-12 bg-willow rounded-2xl flex items-center justify-center text-white text-2xl">
+            ✓
+          </div>
+
+          <div>
+            <h3 class="font-bold text-deepGreen">Qualidade</h3>
+            <p class="text-sm text-gray-600">Produtos selecionados.</p>
+          </div>
+        </div>
+
+        <div class="bg-cornsilk rounded-3xl p-6 flex items-center gap-4 shadow-sm">
+          <div class="w-12 h-12 bg-emerald rounded-2xl flex items-center justify-center text-white text-2xl">
+            ♡
+          </div>
+
+          <div>
+            <h3 class="font-bold text-deepGreen">Conforto</h3>
+            <p class="text-sm text-gray-600">Pensado para o bem-estar.</p>
+          </div>
+        </div>
+
+        <div class="bg-cornsilk rounded-3xl p-6 flex items-center gap-4 shadow-sm">
+          <div class="w-12 h-12 bg-vanilla rounded-2xl flex items-center justify-center text-deepGreen text-2xl">
+            ✦
+          </div>
+
+          <div>
+            <h3 class="font-bold text-deepGreen">Estilo</h3>
+            <p class="text-sm text-gray-600">Design bonito e moderno.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PRODUTOS -->
+    <section id="produtos" class="py-16 px-5">
+      <div class="max-w-7xl mx-auto">
+
+        <div class="text-center mb-12">
+          <span class="text-sm uppercase tracking-widest font-bold text-emerald">
+            Nossos produtos
+          </span>
+
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-deepGreen mt-2">
+            Escolhas que combinam com o estilo do seu pet
+          </h2>
+
+          <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+            Uma seleção de produtos fofos, úteis e cheios de personalidade.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+          <!-- PRODUTO 1 -->
+          <article class="bg-cornsilk rounded-3xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col">
+            <img 
+              src="caminha.jpg"
+              alt="Caminha pet"
+              class="w-full h-52 object-cover"
+            />
+
+            <div class="p-6 flex flex-col flex-1">
+              <span class="w-fit text-xs font-bold text-deepGreen bg-honeydew px-3 py-1 rounded-full">
+                Caminhas
+              </span>
+
+              <h3 class="text-xl font-extrabold text-deepGreen mt-4 mb-2">
+                Caminha Confort Premium
+              </h3>
+
+              <p class="text-gray-600 mb-5 flex-1">
+                Macia, elegante e perfeita para o descanso do seu melhor amigo.
+              </p>
+
+              <p class="text-2xl font-extrabold text-emerald mb-5">
+                R$ 189,90
+              </p>
+
+              <button class="w-full bg-emerald text-white py-3 rounded-full font-bold hover:bg-deepGreen transition">
+                Comprar
+              </button>
+            </div>
+          </article>
+
+          <!-- PRODUTO 2 -->
+          <article class="bg-cornsilk rounded-3xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col">
+            <img 
+              src="brinquedo.jpg"
+              alt="Brinquedo pet"
+              class="w-full h-52 object-cover"
+            />
+
+            <div class="p-6 flex flex-col flex-1">
+              <span class="w-fit text-xs font-bold text-deepGreen bg-honeydew px-3 py-1 rounded-full">
+                Brinquedos
+              </span>
+
+              <h3 class="text-xl font-extrabold text-deepGreen mt-4 mb-2">
+                Brinquedo
+              </h3>
+
+              <p class="text-gray-600 mb-5 flex-1">
+                Diversão garantida e ajuda na saúde dos dentes do seu pet.
+              </p>
+
+              <p class="text-2xl font-extrabold text-emerald mb-5">
+                R$ 49,90
+              </p>
+
+              <button class="w-full bg-emerald text-white py-3 rounded-full font-bold hover:bg-deepGreen transition">
+                Comprar
+              </button>
+            </div>
+          </article>
+
+          <!-- PRODUTO 3 -->
+          <article class="bg-cornsilk rounded-3xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col">
+            <img 
+              src="coleira.jpg"
+              alt="Coleira pet"
+              class="w-full h-52 object-cover"
+            />
+
+            <div class="p-6 flex flex-col flex-1">
+              <span class="w-fit text-xs font-bold text-deepGreen bg-honeydew px-3 py-1 rounded-full">
+                Acessórios
+              </span>
+
+              <h3 class="text-xl font-extrabold text-deepGreen mt-4 mb-2">
+                Coleira Estilo Premium
+              </h3>
+
+              <p class="text-gray-600 mb-5 flex-1">
+                Design moderno, confortável e seguro para passeios estilosos.
+              </p>
+
+              <p class="text-2xl font-extrabold text-emerald mb-5">
+                R$ 79,90
+              </p>
+
+              <button class="w-full bg-emerald text-white py-3 rounded-full font-bold hover:bg-deepGreen transition">
+                Comprar
+              </button>
+            </div>
+          </article>
+
+          <!-- PRODUTO 4 -->
+          <article class="bg-cornsilk rounded-3xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col">
+            <img 
+              src="bandana.jpg"
+              alt="Bandana pet"
+              class="w-full h-52 object-cover"
+            />
+
+            <div class="p-6 flex flex-col flex-1">
+              <span class="w-fit text-xs font-bold text-deepGreen bg-honeydew px-3 py-1 rounded-full">
+                Moda pet
+              </span>
+
+              <h3 class="text-xl font-extrabold text-deepGreen mt-4 mb-2">
+                Bandana Pet&Style
+              </h3>
+
+              <p class="text-gray-600 mb-5 flex-1">
+                Um toque de charme para deixar seu pet ainda mais lindo.
+              </p>
+
+              <p class="text-2xl font-extrabold text-emerald mb-5">
+                R$ 29,90
+              </p>
+
+              <button class="w-full bg-emerald text-white py-3 rounded-full font-bold hover:bg-deepGreen transition">
+                Comprar
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="py-16 px-5 bg-cornsilk">
+      <div class="max-w-7xl mx-auto">
+
+        <div class="text-center mb-12">
+          <span class="text-sm uppercase tracking-widest font-bold text-emerald">
+            Depoimentos
+          </span>
+
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-deepGreen mt-2">
+            O que nossos clientes dizem
+          </h2>
+
+          <p class="text-gray-600 mt-4">
+            Comentários de quem ama cuidar com estilo.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+          <div class="bg-honeydew p-7 rounded-3xl shadow-md">
+            <p class="text-gray-700 mb-6">
+              “A caminha é maravilhosa! Minha Luna dorme o dia inteiro nela. Além de confortável, é muito linda.”
+            </p>
+
+            <h3 class="font-extrabold text-deepGreen">Juliana Martins</h3>
+            <p class="text-sm text-gray-500">Tutora da Luna</p>
+          </div>
+
+          <div class="bg-honeydew p-7 rounded-3xl shadow-md">
+            <p class="text-gray-700 mb-6">
+              “Os brinquedos são resistentes e estilosos. Meu Thor adorou e eu gostei muito da qualidade.”
+            </p>
+
+            <h3 class="font-extrabold text-deepGreen">Carlos Eduardo</h3>
+            <p class="text-sm text-gray-500">Tutor do Thor</p>
+          </div>
+
+          <div class="bg-honeydew p-7 rounded-3xl shadow-md">
+            <p class="text-gray-700 mb-6">
+              “A bandana deixou minha gatinha ainda mais charmosa. Atendimento rápido e produto impecável.”
+            </p>
+
+            <h3 class="font-extrabold text-deepGreen">Mariana Lima</h3>
+            <p class="text-sm text-gray-500">Tutora da Mel</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="py-16 px-5 bg-honeydew">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+
+        <div>
+          <span class="text-sm uppercase tracking-widest font-bold text-emerald">
+            Entre em contato
+          </span>
+
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-deepGreen mt-2 mb-5">
+            Fale com a gente
+          </h2>
+
+          <p class="text-gray-700 mb-8 max-w-lg">
+            Estamos prontos para ajudar você a escolher o produto perfeito para deixar seu pet confortável, feliz e cheio de estilo.
+          </p>
+
+          <div class="space-y-5">
+
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-cornsilk rounded-2xl flex items-center justify-center text-emerald text-xl">
+                ✉
+              </div>
+
+              <div>
+                <h3 class="font-bold text-deepGreen">E-mail</h3>
+                <p class="text-gray-600">contato@petstyle.com.br</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-cornsilk rounded-2xl flex items-center justify-center text-emerald text-xl">
+                ☎
+              </div>
+
+              <div>
+                <h3 class="font-bold text-deepGreen">Telefone</h3>
+                <p class="text-gray-600">(41) 98765-4321</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-cornsilk rounded-2xl flex items-center justify-center text-emerald text-xl">
+                ⌂
+              </div>
+
+              <div>
+                <h3 class="font-bold text-deepGreen">Endereço</h3>
+                <p class="text-gray-600">Rua das Patinhas, 123</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <form class="bg-cornsilk p-6 sm:p-8 rounded-[2rem] shadow-md space-y-5">
+
+          <div>
+            <label for="nome" class="block text-sm font-bold text-deepGreen mb-2">
+              Nome
+            </label>
+
+            <input 
+              id="nome"
+              type="text"
+              placeholder="Seu nome"
+              class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-emerald"
+            />
+          </div>
+
+          <div>
+            <label for="email" class="block text-sm font-bold text-deepGreen mb-2">
+              E-mail
+            </label>
+
+            <input 
+              id="email"
+              type="email"
+              placeholder="Seu e-mail"
+              class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-emerald"
+            />
+          </div>
+
+          <div>
+            <label for="assunto" class="block text-sm font-bold text-deepGreen mb-2">
+              Assunto
+            </label>
+
+            <input 
+              id="assunto"
+              type="text"
+              placeholder="Sobre o que deseja falar?"
+              class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-emerald"
+            />
+          </div>
+
+          <div>
+            <label for="mensagem" class="block text-sm font-bold text-deepGreen mb-2">
+              Mensagem
+            </label>
+
+            <textarea 
+              id="mensagem"
+              rows="5"
+              placeholder="Digite sua mensagem"
+              class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-emerald resize-none"
+            ></textarea>
+          </div>
+
+          <button 
+            type="submit"
+            class="w-full bg-emerald text-white py-3 rounded-full font-bold hover:bg-deepGreen transition shadow-md"
+          >
+            Enviar mensagem
+          </button>
+
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="bg-deepGreen text-white py-6 px-5">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+
+      <div>
+        <h2 class="text-xl font-extrabold">
+          Pet&Style
+        </h2>
+
+        <p class="text-sm text-white/80">
+          Estilo e amor para o seu pet.
+        </p>
+      </div>
+
+      <p class="text-sm text-white/80">
+        © 2026 Pet&Style. Todos os direitos reservados.
+      </p>
+
+    </div>
+  </footer>
+
+</body>
+</html>
